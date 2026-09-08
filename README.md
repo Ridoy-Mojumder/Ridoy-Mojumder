@@ -73,9 +73,13 @@ At the moment, I am:
 
 ## GitHub activity
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Ridoy-Mojumder&show_icons=true&hide_border=true&title_color=17202B&icon_color=7BC5D6&text_color=68717B&bg_color=F5F4EF" alt="Ridoy's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ridoy-Mojumder&layout=compact&hide_border=true&title_color=17202B&text_color=68717B&bg_color=F5F4EF" alt="Most used languages" height="165" />
+<a href="https://github.com/Ridoy-Mojumder">
+  <img src="https://ghchart.rshah.org/7BC5D6/Ridoy-Mojumder" alt="Ridoy's GitHub contribution activity" width="100%" />
+</a>
+
+<p align="center">
+  <a href="https://github.com/Ridoy-Mojumder?tab=repositories"><img src="https://img.shields.io/badge/View%20all%20repositories-17202B?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
+  <a href="https://github.com/Ridoy-Mojumder"><img src="https://img.shields.io/github/followers/Ridoy-Mojumder?style=for-the-badge&label=Followers&color=7BC5D6&labelColor=17202B" alt="GitHub followers" /></a>
 </p>
 
 <br>
